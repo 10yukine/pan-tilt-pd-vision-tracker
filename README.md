@@ -3,10 +3,13 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.9%2B-5C3EE8?logo=opencv&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-Servo-00878F?logo=arduino&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-156789)](LICENSE)
 
-A two-axis servo turret that keeps a coloured object centred in a webcam's view. OpenCV finds the
-object by HSV colour, a PD controller turns the pixel error into servo angles, and an Arduino moves
-the pan and tilt servos over serial.
+A benchtop computer engineering lab that pairs an OpenCV camera demo with a small Arduino
+pan-and-tilt mount. It was built for classroom demonstrations with coloured markers.
+
+**Scope:** This is a supervised classroom prototype, not a general-purpose or safety-critical
+system. The notes below describe this lab build, not a finished product.
 
 ## How it works
 
@@ -115,7 +118,7 @@ Malformed lines are ignored by the firmware.
 
 ## Acknowledgements
 
-Built together with **Gwen Alyzza M. Peregrino**.
+Classroom project by **Joshua Adia** and **Gwen Alyzza M. Peregrino**.
 
 ## License
 
